@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Nabi 👋
+Junior IT Business Analyst
 
-<!--
-**nabimrv-eng/nabimrv-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 Background: Corporate Banking (Relationship Manager Assistant)  
+🔹 Currently transitioning into IT Business / Product Analytics  
+🔹 Interested in CRM systems, mobile apps, and banking products  
 
-Here are some ideas to get you started:
+### What I can do (Junior level)
+- Describe business problems and goals
+- Write basic business & functional requirements
+- Create simple user stories and acceptance criteria
+- Understand REST API on a basic level
+- Work with Jira / Confluence (conceptually)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Portfolio projects
+1. Weather-based Push Notifications (Mobile App)
+2. CRM Sales KPI Dashboard (Banking)
+3. Basic API documentation for BA
+
+📫 LinkedIn: https://www.linkedin.com/in/nabimrv?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
